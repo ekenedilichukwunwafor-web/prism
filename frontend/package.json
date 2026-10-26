@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "description": "Open-source Soroban-native block explorer for the Stellar network",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "test": "vitest run",
     "e2e": "playwright test"
@@ -24,6 +24,7 @@
   "dependencies": {
     "@stellar/js-xdr": "^4.0.0",
     "@stellar/stellar-sdk": "^16.2.0",
+    "ioredis": "^6.0.0",
     "next": "^14.0.0",
     "pg": "^8.13.0",
     "react": "^18.0.0",
